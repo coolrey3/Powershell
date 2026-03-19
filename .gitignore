@@ -1,0 +1,39 @@
+# PowerShell
+*.ps1xml
+*.psc1
+
+# Test Results
+TestResults.xml
+TestResults/
+coverage.xml
+*.coverage
+
+# Logs
+*.log
+logs/
+
+# PSScriptAnalyzer cache
+PSScriptAnalyzerSettings.psd1.cache
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# PowerShell Module Cache
+**/PSGetModuleInfo.xml
+
+# Build artifacts
+build/
+dist/
+*.nupkg
+
+# Sensitive files
+secrets.ps1
+credentials.json
+*.credential
