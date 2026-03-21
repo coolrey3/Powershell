@@ -1,0 +1,41 @@
+# PowerShell Script Artifacts
+*.log
+*.bak
+*.tmp
+*.swp
+*~
+
+# Build artifacts
+bin/
+obj/
+*.dll
+*.exe
+
+# Test results
+TestResults.xml
+coverage.xml
+*.trx
+
+# IDE files
+.vscode/
+.vs/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+C:/Logs/
+logs/
+*.log
+
+# Sensitive files
+*.pfx
+*.p12
+secrets.ps1
+credentials.ps1
+
+# PowerShell module cache
+PSGetModuleInfo.xml

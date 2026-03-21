@@ -1,0 +1,60 @@
+@{
+    # Script module or binary module file associated with this manifest
+    RootModule = ''
+    
+    # Version number of this module
+    ModuleVersion = '1.0.0'
+    
+    # ID used to uniquely identify this module
+    GUID = 'a1b2c3d4-e5f6-4a5b-8c9d-0e1f2a3b4c5d'
+    
+    # Author of this module
+    Author = 'Raymundo Mercedes'
+    
+    # Company or vendor of this module
+    CompanyName = 'Unknown'
+    
+    # Copyright statement for this module
+    Copyright = '(c) 2026. All rights reserved.'
+    
+    # Description of the functionality provided by this module
+    Description = 'PowerShell automation scripts for application installation and registry management'
+    
+    # Minimum version of the PowerShell engine required by this module
+    PowerShellVersion = '5.1'
+    
+    # Scripts (.ps1) that are included in this module
+    ScriptsToProcess = @(
+        'Mercedes_Raymundo_ApplicationTool.ps1',
+        'Mercedes_Raymundo_RegistryTool.ps1'
+    )
+    
+    # Functions to export from this module
+    FunctionsToExport = @()
+    
+    # Cmdlets to export from this module
+    CmdletsToExport = @()
+    
+    # Variables to export from this module
+    VariablesToExport = @()
+    
+    # Aliases to export from this module
+    AliasesToExport = @()
+    
+    # Private data to pass to the module specified in RootModule/ModuleToProcess
+    PrivateData = @{
+        PSData = @{
+            # Tags applied to this module
+            Tags = @('PowerShell', 'Automation', 'Installation', 'Registry', 'Windows')
+            
+            # A URL to the license for this module
+            LicenseUri = ''
+            
+            # A URL to the main website for this project
+            ProjectUri = 'https://github.com/coolrey3/Powershell'
+            
+            # ReleaseNotes of this module
+            ReleaseNotes = 'Initial release with application installation and registry management scripts'
+        }
+    }
+}
