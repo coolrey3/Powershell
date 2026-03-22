@@ -1,0 +1,47 @@
+# PowerShell specific
+*.ps1xml
+*.psc1
+*.psd1~
+*.psm1~
+
+# Build artifacts
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+logs/
+Logs/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# Testing
+TestResults/
+coverage/
+*.coverage
+
+# Package management
+packages/
+*.nupkg
+
+# Secrets and credentials
+*.cred
+*.credential
+secrets.json
+appsettings.*.json
+!appsettings.json
